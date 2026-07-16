@@ -1,25 +1,25 @@
 services:
   postgres:
     image: postgis/postgis:16-3.4
-    container_name: oilguardian-postgres
+    container_name: petromind-postgres
     restart: unless-stopped
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:-oilguardian}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-oilguardian}
-      POSTGRES_DB: ${POSTGRES_DB:-oilguardian}
+      POSTGRES_USER: ${POSTGRES_USER:-petromind}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-petromind}
+      POSTGRES_DB: ${POSTGRES_DB:-petromind}
     ports:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-oilguardian}"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-petromind}"]
       interval: 5s
       timeout: 5s
       retries: 10
 
   redis:
     image: redis:7-alpine
-    container_name: oilguardian-redis
+    container_name: petromind-redis
     restart: unless-stopped
     ports:
       - "6379:6379"
@@ -35,7 +35,7 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: oilguardian-backend
+    container_name: petromind-backend
     restart: unless-stopped
     env_file:
       - .env
@@ -55,7 +55,7 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
-    container_name: oilguardian-frontend
+    container_name: petromind-frontend
     restart: unless-stopped
     env_file:
       - .env

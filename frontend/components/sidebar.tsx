@@ -13,12 +13,12 @@ const primary = [
 export function Sidebar() {
   const pathname = usePathname();
   return <aside className="sidebar">
-    <div className="brand"><div className="brand-mark"><span>O</span></div><div><strong>OILGUARDIAN</strong><small>OPERATIONS INTELLIGENCE</small></div></div>
+    <div className="brand"><div className="brand-mark"><span>P</span></div><div><strong>PETROMIND</strong><small>OPERATIONS INTELLIGENCE</small></div></div>
     <nav aria-label="Primary navigation">
       <p className="nav-label">OPERATIONS</p>
       {primary.map(([icon, label, href], i) => <Link className={`nav-item ${pathname === href ? "active" : ""}`} href={href} key={label}><Icon name={icon}/><span>{label}</span>{i === 4 && <b>3</b>}</Link>)}
       <p className="nav-label second">INTELLIGENCE</p>
-      <Link className={`nav-item ${pathname === "/guardian" ? "active" : ""}`} href="/guardian"><Icon name="spark"/><span>Ask Guardian AI</span><i>AI</i></Link>
+      <Link className={`nav-item ${pathname === "/guardian" ? "active" : ""}`} href="/guardian"><Icon name="spark"/><span>Ask PetroMind AI</span><i>AI</i></Link>
       <Link className={`nav-item ${pathname === "/reports" ? "active" : ""}`} href="/reports"><Icon name="file"/><span>Reports</span></Link>
     </nav>
     <div className="system-card"><div><span className="pulse"/>SYSTEM STATUS</div><strong>All systems operational</strong><small>Updated 2 min ago</small></div>

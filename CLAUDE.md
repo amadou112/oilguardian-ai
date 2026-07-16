@@ -2,11 +2,11 @@
 
 ## Project Name
 
-**OilGuardian AI — AI-Powered Oil & Gas Operations Management Platform**
+**PetroMind AI — AI-Powered Oil & Gas Operations Management Platform**
 
 ## Project Purpose
 
-OilGuardian AI is an enterprise-grade, AI-powered platform for modernizing oil and gas operations. It centralizes production monitoring, pipeline integrity, predictive maintenance, worker safety, environmental compliance, incident management, asset intelligence, supply chain operations, and executive reporting.
+PetroMind AI is an enterprise-grade, AI-powered platform for modernizing oil and gas operations. It centralizes production monitoring, pipeline integrity, predictive maintenance, worker safety, environmental compliance, incident management, asset intelligence, supply chain operations, and executive reporting.
 
 The platform must demonstrate how artificial intelligence, retrieval-augmented generation, predictive analytics, geospatial intelligence, IoT data, and multi-agent workflows can support safer, more efficient, and more sustainable oil and gas operations.
 
@@ -709,7 +709,7 @@ Start as a modular monolith. Do not prematurely create microservices. Organize m
 # 7. Repository Structure
 
 ```text
-oilguardian-ai/
+petromind-ai/
 ├── CLAUDE.md
 ├── README.md
 ├── docker-compose.yml
@@ -1434,10 +1434,10 @@ Create `.env.example` with placeholders such as:
 
 ```env
 APP_ENV=development
-APP_NAME=OilGuardian AI
+APP_NAME=PetroMind AI
 API_V1_PREFIX=/api/v1
 
-DATABASE_URL=postgresql+psycopg://user:password@postgres:5432/oilguardian
+DATABASE_URL=postgresql+psycopg://user:password@postgres:5432/petromind
 REDIS_URL=redis://redis:6379/0
 
 JWT_SECRET_KEY=replace_me
@@ -1504,7 +1504,7 @@ A feature is complete only when:
 
 # 25. Final Product Vision
 
-OilGuardian AI should look and behave like a modern enterprise operations platform rather than a collection of disconnected AI demos.
+PetroMind AI should look and behave like a modern enterprise operations platform rather than a collection of disconnected AI demos.
 
 The final product should demonstrate:
 

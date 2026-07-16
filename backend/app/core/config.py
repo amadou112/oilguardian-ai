@@ -7,11 +7,11 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     app_env: str = "development"
-    app_name: str = "OilGuardian AI"
+    app_name: str = "PetroMind AI"
     app_debug: bool = True
     api_v1_prefix: str = "/api/v1"
 
-    database_url: str = "postgresql+psycopg://oilguardian:oilguardian@localhost:5432/oilguardian"
+    database_url: str = "postgresql+psycopg://petromind:petromind@localhost:5432/petromind"
     redis_url: str = "redis://localhost:6379/0"
 
     jwt_secret_key: str = "replace_me"

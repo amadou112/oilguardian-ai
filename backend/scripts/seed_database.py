@@ -17,9 +17,9 @@ from app.models.organization import Organization
 from app.models.role import Role
 from app.models.user import User
 
-DEMO_ORG_NAME = "OilGuardian Demo Operations"
-DEMO_ORG_SLUG = "oilguardian-demo"
-DEMO_ADMIN_EMAIL = "admin@oilguardian.demo"
+DEMO_ORG_NAME = "PetroMind Demo Operations"
+DEMO_ORG_SLUG = "petromind-demo"
+DEMO_ADMIN_EMAIL = "admin@petromind.demo"
 DEMO_ADMIN_PASSWORD = "ChangeMe123!"
 
 
@@ -46,7 +46,7 @@ def seed() -> None:
             admin = User(
                 email=DEMO_ADMIN_EMAIL,
                 hashed_password=hash_password(DEMO_ADMIN_PASSWORD),
-                full_name="OilGuardian Admin",
+                full_name="PetroMind Admin",
                 organization_id=org.id,
                 is_superuser=True,
                 roles=[roles_by_name[SYSTEM_ADMINISTRATOR]],

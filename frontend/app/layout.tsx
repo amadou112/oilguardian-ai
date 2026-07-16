@@ -5,7 +5,7 @@ import "./translator.css";
 import { LanguageTranslator } from "../components/language-translator";
 
 export const metadata: Metadata = {
-  title: "OilGuardian AI | Command Center",
+  title: "PetroMind AI | Command Center",
   description: "AI-powered oil and gas operations intelligence",
 };
 

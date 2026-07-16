@@ -71,7 +71,7 @@ td button:hover{transform:translateX(2px);color:var(--ink)}
 .status-tag.critical,.status-tag.evidence-due{background:#fae5e2;color:#ab4037}
 .status-tag.monitor,.status-tag.low-stock,.status-tag.actions-open,.status-tag.under-review{background:#f9efd9;color:#967016}
 
-/* ---------- Guardian AI page ---------- */
+/* ---------- PetroMind AI page ---------- */
 .guardian-page{max-width:1050px}
 .guardian-hero{text-align:center;padding:40px 20px 22px}
 .hero-orb{width:58px;height:58px;border-radius:15px;transform:rotate(45deg);color:#dbb64c;display:grid;place-items:center;margin:0 auto 20px;
