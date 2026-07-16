@@ -1,0 +1,33 @@
+.language-switcher{position:fixed;right:24px;bottom:22px;z-index:50;font-family:'DM Sans',sans-serif;direction:ltr}
+.language-trigger{height:38px;min-width:82px;border:1px solid #d4d9d5;background:#fff;color:#33413b;border-radius:20px;
+  box-shadow:0 5px 22px #173f3025;display:flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;
+  transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),border-color var(--dur) var(--ease)}
+.language-trigger:hover{transform:translateY(-2px);box-shadow:0 10px 28px #173f3030;border-color:#c3cac4}
+.language-trigger span{color:#9b7920;font-size:17px}
+.language-trigger b{font-size:10px}
+.language-trigger i{font-style:normal;color:#8d9691;transition:transform var(--dur) var(--ease)}
+.language-switcher:has(.language-menu) .language-trigger i{transform:rotate(180deg)}
+.language-menu{position:absolute;right:0;bottom:47px;width:230px;background:#fff;border:1px solid #dfe3df;border-radius:var(--radius-md);
+  box-shadow:0 15px 40px #173f3030;padding:7px;transform-origin:bottom right;animation:scaleIn .18s var(--ease-spring) both}
+.language-menu button{width:100%;border:0;background:transparent;border-radius:8px;padding:9px;display:grid;
+  grid-template-columns:28px 1fr auto 16px;align-items:center;text-align:left;gap:6px;color:#34413b;cursor:pointer;
+  transition:background var(--dur-fast) var(--ease)}
+.language-menu button:hover,.language-menu button.selected{background:#edf4f0}
+.language-menu button>b{font-size:8px;color:#92711c}
+.language-menu button>span{font-size:10px;font-weight:600}
+.language-menu button>small{font-size:9px;color:#8a938f}
+.language-menu button>i{font-style:normal;color:#2d7959}
+
+[dir="rtl"] body{font-family:Arial,'DM Sans',sans-serif}
+[dir="rtl"] .sidebar{left:auto;right:0}
+[dir="rtl"] main{margin-left:0;margin-right:246px}
+[dir="rtl"] .metric-icon{right:auto;left:17px}
+[dir="rtl"] .language-switcher{right:auto;left:24px}
+[dir="rtl"] .language-menu{right:auto;left:0;transform-origin:bottom left}
+[dir="rtl"] .profile svg,[dir="rtl"] .risk-row>button svg{transform:rotate(180deg)}
+@media(max-width:1100px){[dir="rtl"] main{margin-right:210px}}
+@media(max-width:760px){
+  [dir="rtl"] main{margin-right:0}
+  .language-switcher{right:14px;bottom:14px}
+  [dir="rtl"] .language-switcher{right:auto;left:14px}
+}
